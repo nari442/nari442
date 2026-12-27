@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Listening</title>
+  <style>
+    path { stroke: #218558; transform-origin: 12px 12px }
+    @media (prefers-color-scheme: dark) { path { stroke: #8fdeb0 } }
+    @media (prefers-reduced-motion: no-preference) {
+      path { animation: play 1.2s ease-in-out infinite alternate }
+      path:nth-of-type(2) { animation-delay: -.6s }
+      path:nth-of-type(3) { animation-delay: -.25s }
+      path:nth-of-type(4) { animation-delay: -.92s }
+      path:nth-of-type(5) { animation-delay: -.42s }
+    }
+    @keyframes play {
+      0%, 100% { transform: scaleY(.5) }
+      29% { transform: scaleY(1.06) }
+      57% { transform: scaleY(.34) }
+      80% { transform: scaleY(.92) }
+    }
+  </style>
+  <g stroke-width="2.75" stroke-linecap="round">
+    <path d="M3 9v6"/>
+    <path d="M7.5 5v14"/>
+    <path d="M12 3v18"/>
+    <path d="M16.5 6v12"/>
+    <path d="M21 8v8"/>
+  </g>
+</svg>

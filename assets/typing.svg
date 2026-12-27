@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Typing</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      circle { animation: type 2.4s ease-in-out infinite }
+      circle:nth-of-type(2) { animation-delay: .16s }
+      circle:nth-of-type(3) { animation-delay: .32s }
+    }
+    @keyframes type {
+      0%, 30%, 100% { transform: none }
+      15% { transform: translateY(-2px) }
+    }
+  </style>
+  <path d="M7 3h10a5 5 0 0 1 5 5v5a5 5 0 0 1-5 5h-7l-6 4v-5a5 5 0 0 1-2-4V8a5 5 0 0 1 5-5Z" fill="#222935" stroke="#aab6c7" stroke-width="1.5" stroke-linejoin="round"/>
+  <g fill="#f5f7fb">
+    <circle cx="7" cy="11" r="1.4"/>
+    <circle cx="12" cy="11" r="1.4"/>
+    <circle cx="17" cy="11" r="1.4"/>
+  </g>
+</svg>
